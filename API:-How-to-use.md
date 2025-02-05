@@ -47,7 +47,8 @@ LiveDropManager liveDropManager = api.liveDropManager();
 
 // Create a new lootbox
 Lootbox newLootbox = new Lootbox("exampleLootbox", Component.text("Example Lootbox"), Material.CHEST, new ArrayList<>());
-dbManager.lootboxManager().save(newLootbox);```
+dbManager.lootboxManager().save(newLootbox);
+```
 
 ### How to import
 To import the SimpleLootbox API into your project, add the following dependency to your `build.gradle` file:
